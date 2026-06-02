@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emocije App Emoji</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="login">
+
+    <h1>🌈 Emocije</h1>
+
+    <input id="name" placeholder="Upiši ime">
+
+    <button onclick="enter()">Uđi</button>
+
+</div>
+
+<div id="app">
+
+    <h2 id="welcome"></h2>
+
+    <div>
+        <button onclick="setMood('happy')">😄 Sretno</button>
+        <button onclick="setMood('sad')">😢 Tužno</button>
+        <button onclick="setMood('energy')">⚡ Energija</button>
+        <button onclick="setMood('angry')">😡 Ljutnja</button>
+        <button onclick="setMood('chill')">😌 Smirenost</button>
+    </div>
+
+    <h3>📝 Kako se osjećaš?</h3>
+
+    <textarea id="text" placeholder="Napiši kako se osjećaš..."></textarea>
+
+    <br>
+
+    <button onclick="react()">Pošalji</button>
+
+    <div id="bigEmoji"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
